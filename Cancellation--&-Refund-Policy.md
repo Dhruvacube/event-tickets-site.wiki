@@ -4,13 +4,13 @@ Thank you for shopping at Tanza Gaming League 2.0.
 
 The following terms are applicable for any products that You purchased with Us.
 
-# Interpretation and Definitions
+## 1\. Interpretation and Definitions
 
-## Interpretation
+### Interpretation
 
 The words of which the initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural.
 
-## Definitions
+### Definitions
 
 For the purposes of this Return and Refund Policy:
 
@@ -26,7 +26,7 @@ For the purposes of this Return and Refund Policy:
 
 *   **You** means the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable.
 
-# Your Order Cancellation Rights
+## 2\. Your Order Cancellation Rights
 
 You are entitled to cancel Your Order within 7 days without giving any reason for doing so.
 
