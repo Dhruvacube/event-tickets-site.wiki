@@ -6,11 +6,11 @@ The following terms are applicable for any products that You purchased with Us.
 
 ## 1\. Interpretation and Definitions
 
-### Interpretation
+### 0\.01 Interpretation
 
 The words of which the initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural.
 
-### Definitions
+### 0\.02 Definitions
 
 For the purposes of this Return and Refund Policy:
 
