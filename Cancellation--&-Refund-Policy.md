@@ -16,13 +16,13 @@ For the purposes of this Return and Refund Policy:
 
 *   **Company** (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to Student Organization Tanzanite, Jalandhar - Delhi, Grand Trunk Rd, Phagwara, Punjab 144001.
 
-*   **Goods** refer to the items offered for sale on the Service.
+*   **Tickets** refer to the gaming events listed in the site.
 
-*   **Orders** mean a request by You to purchase Goods from Us.
+*   **Orders** mean a request by You to purchase Tickets from Us.
 
 *   **Service** refers to the Website.
 
-*   **Website** refers to Tanza Gaming League 2.0, accessible from [https://tanzanitelpu.com/](https://tanzanitelpu.com/)
+*   **Website** refers to `Tanza Gaming League 2.0`, accessible from [https://tanzanitelpu.com/](https://tanzanitelpu.com/)
 
 *   **You** means the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable.
 
