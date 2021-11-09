@@ -293,5 +293,3 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 21\. **Contact Us**
 
 If you have any questions about this Privacy Policy, please contact us by email: **tanzanitelpu@gmail.com**.
-
-This [Privacy Policy](https://policymaker.io/privacy-policy/) was created for **https://tanzanitelpu.com/** by [PolicyMaker.io](https://policymaker.io) on 2021-11-09.
