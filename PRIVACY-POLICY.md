@@ -1,5 +1,4 @@
-**PRIVACY POLICY**
-------------------
+# **PRIVACY POLICY**
 
 Effective date: 2021-11-09
 
@@ -43,15 +42,15 @@ We collect several different types of information for various purposes to provid
 
 While using our Service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you (**“Personal Data”**). Personally identifiable information may include, but is not limited to:
 
-0.1. Email address
+0.1\. Email address
 
-0.2. First name and last name
+0.2\. First name and last name
 
-0.3. Phone number
+0.3\. Phone number
 
-0.4. Address, Country, State, Province, ZIP/Postal code, City
+0.4\. Address, Country, State, Province, ZIP/Postal code, City
 
-0.5. Cookies and Usage Data
+0.5\. Cookies and Usage Data
 
 We may use your Personal Data to contact you with newsletters, marketing or promotional materials and other information that may be of interest to you. You may opt out of receiving any, or all, of these communications from us by following the unsubscribe link.
 
@@ -79,13 +78,13 @@ You can instruct your browser to refuse all cookies or to indicate when a cookie
 
 Examples of Cookies we use:
 
-0.1. **Session Cookies:** We use Session Cookies to operate our Service.
+0.1\. **Session Cookies:** We use Session Cookies to operate our Service.
 
-0.2. **Preference Cookies:** We use Preference Cookies to remember your preferences and various settings.
+0.2\. **Preference Cookies:** We use Preference Cookies to remember your preferences and various settings.
 
-0.3. **Security Cookies:** We use Security Cookies for security purposes.
+0.3\. **Security Cookies:** We use Security Cookies for security purposes.
 
-0.4. **Advertising Cookies:** Advertising Cookies are used to serve you with advertisements that may be relevant to you and your interests.
+0.4\. **Advertising Cookies:** Advertising Cookies are used to serve you with advertisements that may be relevant to you and your interests.
 
 **Other Data**
 
@@ -95,31 +94,31 @@ While using our Service, we may also collect the following information: sex, age
 
 Student Organization Tanzanite uses the collected data for various purposes:
 
-0.1. to provide and maintain our Service;
+0.1\. to provide and maintain our Service;
 
-0.2. to notify you about changes to our Service;
+0.2\. to notify you about changes to our Service;
 
-0.3. to allow you to participate in interactive features of our Service when you choose to do so;
+0.3\. to allow you to participate in interactive features of our Service when you choose to do so;
 
-0.4. to provide customer support;
+0.4\. to provide customer support;
 
-0.5. to gather analysis or valuable information so that we can improve our Service;
+0.5\. to gather analysis or valuable information so that we can improve our Service;
 
-0.6. to monitor the usage of our Service;
+0.6\. to monitor the usage of our Service;
 
-0.7. to detect, prevent and address technical issues;
+0.7\. to detect, prevent and address technical issues;
 
-0.8. to fulfil any other purpose for which you provide it;
+0.8\. to fulfil any other purpose for which you provide it;
 
-0.9. to carry out our obligations and enforce our rights arising from any contracts entered into between you and us, including for billing and collection;
+0.9\. to carry out our obligations and enforce our rights arising from any contracts entered into between you and us, including for billing and collection;
 
-0.10. to provide you with notices about your account and/or subscription, including expiration and renewal notices, email-instructions, etc.;
+0.10\. to provide you with notices about your account and/or subscription, including expiration and renewal notices, email-instructions, etc.;
 
-0.11. to provide you with news, special offers and general information about other goods, services and events which we offer that are similar to those that you have already purchased or enquired about unless you have opted not to receive such information;
+0.11\. to provide you with news, special offers and general information about other goods, services and events which we offer that are similar to those that you have already purchased or enquired about unless you have opted not to receive such information;
 
-0.12. in any other way we may describe when you provide the information;
+0.12\. in any other way we may describe when you provide the information;
 
-0.13. for any other purpose with your consent.
+0.13\. for any other purpose with your consent.
 
 6\. **Retention of Data**
 
@@ -141,25 +140,25 @@ Student Organization Tanzanite will take all the steps reasonably necessary to e
 
 We may disclose personal information that we collect, or you provide:
 
-0.1. **Business Transaction.**
+0.1\. **Business Transaction.**
 
 If we or our subsidiaries are involved in a merger, acquisition or asset sale, your Personal Data may be transferred.
 
-0.2. **Other cases. We may disclose your information also:**
+0.2\. **Other cases. We may disclose your information also:**
 
-0.2.1. to our subsidiaries and affiliates;
+0.2.1\. to our subsidiaries and affiliates;
 
-0.2.2. to contractors, service providers, and other third parties we use to support our business;
+0.2.2\. to contractors, service providers, and other third parties we use to support our business;
 
-0.2.3. to fulfill the purpose for which you provide it;
+0.2.3\. to fulfill the purpose for which you provide it;
 
-0.2.4. for the purpose of including your company’s logo on our website;
+0.2.4\. for the purpose of including your company’s logo on our website;
 
-0.2.5. for any other purpose disclosed by us when you provide the information;
+0.2.5\. for any other purpose disclosed by us when you provide the information;
 
-0.2.6. with your consent in any other cases;
+0.2.6\. with your consent in any other cases;
 
-0.2.7. if we believe disclosure is necessary or appropriate to protect the rights, property, or safety of the Company, our customers, or others.
+0.2.7\. if we believe disclosure is necessary or appropriate to protect the rights, property, or safety of the Company, our customers, or others.
 
 9\. **Security of Data**
 
@@ -175,17 +174,17 @@ If you wish to be informed what Personal Data we hold about you and if you want 
 
 In certain circumstances, you have the following data protection rights:
 
-0.1. the right to access, update or to delete the information we have on you;
+0.1\. the right to access, update or to delete the information we have on you;
 
-0.2. the right of rectification. You have the right to have your information rectified if that information is inaccurate or incomplete;
+0.2\. the right of rectification. You have the right to have your information rectified if that information is inaccurate or incomplete;
 
-0.3. the right to object. You have the right to object to our processing of your Personal Data;
+0.3\. the right to object. You have the right to object to our processing of your Personal Data;
 
-0.4. the right of restriction. You have the right to request that we restrict the processing of your personal information;
+0.4\. the right of restriction. You have the right to request that we restrict the processing of your personal information;
 
-0.5. the right to data portability. You have the right to be provided with a copy of your Personal Data in a structured, machine-readable and commonly used format;
+0.5\. the right to data portability. You have the right to be provided with a copy of your Personal Data in a structured, machine-readable and commonly used format;
 
-0.6. the right to withdraw consent. You also have the right to withdraw your consent at any time where we rely on your consent to process your personal information;
+0.6\. the right to withdraw consent. You also have the right to withdraw your consent at any time where we rely on your consent to process your personal information;
 
 Please note that we may ask you to verify your identity before responding to such requests. Please note, we may not able to provide Service without some necessary data.
 
@@ -197,13 +196,13 @@ CalOPPA is the first state law in the nation to require commercial websites and 
 
 According to CalOPPA we agree to the following:
 
-0.1. users can visit our site anonymously;
+0.1\. users can visit our site anonymously;
 
-0.2. our Privacy Policy link includes the word “Privacy”, and can easily be found on the home page of our website;
+0.2\. our Privacy Policy link includes the word “Privacy”, and can easily be found on the home page of our website;
 
-0.3. users will be notified of any privacy policy changes on our Privacy Policy Page;
+0.3\. users will be notified of any privacy policy changes on our Privacy Policy Page;
 
-0.4. users are able to change their personal information by emailing us at **tanzanitelpu@gmail.com**.
+0.4\. users are able to change their personal information by emailing us at **tanzanitelpu@gmail.com**.
 
 Our Policy on “Do Not Track” Signals:
 
@@ -215,27 +214,27 @@ You can enable or disable Do Not Track by visiting the Preferences or Settings p
 
 If you are a California resident, you are entitled to learn what data we collect about you, ask to delete your data and not to sell (share) it. To exercise your data protection rights, you can make certain requests and ask us:
 
-**0.1. What personal information we have about you. If you make this request, we will return to you:**
+**0.1\. What personal information we have about you. If you make this request, we will return to you:**
 
-0.0.1. The categories of personal information we have collected about you.
+0.0.1\. The categories of personal information we have collected about you.
 
-0.0.2. The categories of sources from which we collect your personal information.
+0.0.2\. The categories of sources from which we collect your personal information.
 
-0.0.3. The business or commercial purpose for collecting or selling your personal information.
+0.0.3\. The business or commercial purpose for collecting or selling your personal information.
 
-0.0.4. The categories of third parties with whom we share personal information.
+0.0.4\. The categories of third parties with whom we share personal information.
 
-0.0.5. The specific pieces of personal information we have collected about you.
+0.0.5\. The specific pieces of personal information we have collected about you.
 
-0.0.6. A list of categories of personal information that we have sold, along with the category of any other company we sold it to. If we have not sold your personal information, we will inform you of that fact.
+0.0.6\. A list of categories of personal information that we have sold, along with the category of any other company we sold it to. If we have not sold your personal information, we will inform you of that fact.
 
-0.0.7. A list of categories of personal information that we have disclosed for a business purpose, along with the category of any other company we shared it with.
+0.0.7\. A list of categories of personal information that we have disclosed for a business purpose, along with the category of any other company we shared it with.
 
 Please note, you are entitled to ask us to provide you with this information up to two times in a rolling twelve-month period. When you make this request, the information provided may be limited to the personal information we collected about you in the previous 12 months.
 
-**0.2. To delete your personal information. If you make this request, we will delete the personal information we hold about you as of the date of your request from our records and direct any service providers to do the same. In some cases, deletion may be accomplished through de-identification of the information. If you choose to delete your personal information, you may not be able to use certain functions that require your personal information to operate.**
+**0.2\. To delete your personal information. If you make this request, we will delete the personal information we hold about you as of the date of your request from our records and direct any service providers to do the same. In some cases, deletion may be accomplished through de-identification of the information. If you choose to delete your personal information, you may not be able to use certain functions that require your personal information to operate.**
 
-**0.3. To stop selling your personal information. We don’t sell or rent your personal information to any third parties for any purpose. We do not sell your personal information for monetary consideration. However, under some circumstances, a transfer of personal information to a third party, or within our family of companies, without monetary consideration may be considered a “sale” under California law. You are the only owner of your Personal Data and can request disclosure or deletion at any time.**
+**0.3\. To stop selling your personal information. We don’t sell or rent your personal information to any third parties for any purpose. We do not sell your personal information for monetary consideration. However, under some circumstances, a transfer of personal information to a third party, or within our family of companies, without monetary consideration may be considered a “sale” under California law. You are the only owner of your Personal Data and can request disclosure or deletion at any time.**
 
 If you submit a request to stop selling your personal information, we will stop making such transfers.
 
@@ -281,7 +280,7 @@ For example, the outlined [privacy policy](https://policymaker.io/privacy-policy
 
 Our Services are not intended for use by children under the age of 18 (**“Child”** or **“Children”**).
 
-We do not knowingly collect personally identifiable information from Children under 18. If you become aware that a Child has provided us with Personal Data, please contact us. If we become aware that we have collected Personal Data from Children without verification of parental consent, we take steps to remove that information from our servers.
+We do not knowingly collect personally identifiable information from Children under 18\. If you become aware that a Child has provided us with Personal Data, please contact us. If we become aware that we have collected Personal Data from Children without verification of parental consent, we take steps to remove that information from our servers.
 
 20\. **Changes to This Privacy Policy**
 
