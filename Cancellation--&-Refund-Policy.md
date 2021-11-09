@@ -28,17 +28,14 @@ For the purposes of this Return and Refund Policy:
 
 ## 2\. Your Order Cancellation Rights
 
-You are entitled to cancel Your Order within 7 days without giving any reason for doing so.
-
-The deadline for cancelling an Order is 7 days from the date on which You received the Goods or on which a third party you have appointed, who is not the carrier, takes possession of the product delivered.
+You are entitled to cancel right at the moment when the `Razorpay Payment` portal shows up or if you have payed and still want to cancel then with 2 business days you need to mail us at tanzanite.lpu@gmail.com.
 
 In order to exercise Your right of cancellation, You must inform Us of your decision by means of a clear statement. You can inform us of your decision by:
 
 *   By email: tanzanite.lpu@gmail.com
+*   By contact number provided in the [site](https://tanzanitelpu.com/#footer).
 
-*   By visiting this page on our website: [https://tanzanitelpu.com/](https://tanzanitelpu.com/)
-
-We will reimburse You no later than 14 days from the day on which We receive the returned Goods. We will use the same means of payment as You used for the Order, and You will not incur any fees for such reimbursement.
+We will reimburse You no later than 14 days. We will try to use the same means of payment as You used for the Order, and You will not incur any fees for such reimbursement.
 
 ## 3\. Contact Us
 
