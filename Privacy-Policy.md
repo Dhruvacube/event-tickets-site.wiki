@@ -32,6 +32,12 @@ Our Terms and Conditions (**“Terms”**) govern all use of our Service and tog
 
 **THE USER** is the individual using our Service. The User corresponds to the Data Subject, who is the subject of Personal Data.
 
+**CLOUDFLARE** Inc. is an American web infrastructure and website security company that provides content delivery network and DDoS mitigation services.
+
+**SSL CERTIFICATE** is a digital certificate that authenticates a website's identity and enables an encrypted connection. SSL stands for Secure Sockets Layer, a security protocol that creates an encrypted link between a web server and a web browser.
+
+**DDoS** stands for Distributed Denial of Service, and it's a method where cybercriminals flood a network with so much malicious traffic that it cannot operate or communicate as it normally would. This causes the site's normal traffic, also known as legitimate packets, to come to a halt
+
 ## 3\. **Information Collection and Use**
 
 We collect several different types of information for various purposes to provide and improve our Service to you.
@@ -162,7 +168,7 @@ If we or our subsidiaries are involved in a merger, acquisition or asset sale, y
 
 ## 9\. **Security of Data**
 
-The security of your data is important to us but remember that no method of transmission over the Internet or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your Personal Data, we cannot guarantee its absolute security.
+The security of your data is important to us but remember that no method of transmission over the Internet or method of electronic storage is 100% secure. We use Cloudflare to protect the site any DDOS attack and provide the site with a SSL Certificate. While we strive to use commercially acceptable means to protect your Personal Data, we cannot guarantee its absolute security.
 
 ## 10\. **Your Data Protection Rights Under General Data Protection Regulation (GDPR)**
 
