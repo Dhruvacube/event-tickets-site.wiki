@@ -12,7 +12,7 @@ Our Privacy Policy also governs your use of our Service and explains how we coll
 
 Your agreement with us includes these Terms and our Privacy Policy (“Agreements”). You acknowledge that you have read and understood Agreements, and agree to be bound of them.
 
-If you do not agree with (or cannot comply with) Agreements, then you may not use the Service, but please let us know by emailing at **tanzanite.lpu@gmail.com** so we can try to find a solution. These Terms apply to all visitors, users and others who wish to access or use Service.
+If you do not agree with (or cannot comply with) Agreements, then you may not use the Service, but please let us know by emailing at **tanzanite.lpu@gmail.com** or sending a direct message to [HATSUNE MIKU#0001](https://discord.com/users/571889108046184449/) on discord, so we can try to find a solution. These Terms apply to all visitors, users and others who wish to access or use Service.
 
 ## 2\. **Communications**
 
@@ -112,15 +112,21 @@ You can contact our Copyright Agent via email at tanzanite.lpu@gmail.com.
 
 ## 12\. **Error Reporting and Feedback**
 
-You may provide us either directly at tanzanite.lpu@gmail.com or via third party sites and tools with information and feedback concerning errors, suggestions for improvements, ideas, problems, complaints, and other matters related to our Service (“Feedback”). You acknowledge and agree that: (i) you shall not retain, acquire or assert any intellectual property right or other right, title or interest in or to the Feedback; (ii) Company may have development ideas similar to the Feedback; (iii) Feedback does not contain confidential information or proprietary information from you or any third party; and (iv) Company is not under any obligation of confidentiality with respect to the Feedback. In the event the transfer of the ownership to the Feedback is not possible due to applicable mandatory laws, you grant Company and its affiliates an exclusive, transferable, irrevocable, free-of-charge, sub-licensable, unlimited and perpetual right to use (including copy, modify, create derivative works, publish, distribute and commercialize) Feedback in any manner and for any purpose.
+You may provide us either directly at tanzanite.lpu@gmail.com or send it to [HATSUNE MIKU#0001](https://discord.com/users/571889108046184449/) directly on discord with information and feedback concerning errors, suggestions for improvements, ideas, problems, complaints, and other matters related to our Service (“Feedback”). You acknowledge and agree that: 
+
+(i) you shall not retain, acquire or assert any intellectual property right or other right, title or interest in or to the Feedback; 
+
+(ii) Company may have development ideas similar to the Feedback; 
+
+(iii) Feedback does not contain confidential information or proprietary information from you or any third party; and 
+
+(iv) Company is not under any obligation of confidentiality with respect to the Feedback. In the event the transfer of the ownership to the Feedback is not possible due to applicable mandatory laws, you grant Company and its affiliates an exclusive, transferable, irrevocable, free-of-charge, sub-licensable, unlimited and perpetual right to use (including copy, modify, create derivative works, publish, distribute and commercialize) Feedback in any manner and for any purpose.
 
 ## 13\. **Links To Other Web Sites**
 
 Our Service may contain links to third party web sites or services that are not owned or controlled by Student Organization Tanzanite.
 
 Student Organization Tanzanite has no control over, and assumes no responsibility for the content, privacy policies, or practices of any third party web sites or services. We do not warrant the offerings of any of these entities/individuals or their websites.
-
-For example, the outlined [Terms of Use](https://policymaker.io/terms-and-conditions/) have been created using [PolicyMaker.io](https://policymaker.io/), a free web application for generating high-quality legal documents. PolicyMaker’s [Terms and Conditions generator](https://policymaker.io/terms-and-conditions/) is an easy-to-use free tool for creating an excellent standard Terms of Service template for a website, blog, e-commerce store or app.
 
 YOU ACKNOWLEDGE AND AGREE THAT COMPANY SHALL NOT BE RESPONSIBLE OR LIABLE, DIRECTLY OR INDIRECTLY, FOR ANY DAMAGE OR LOSS CAUSED OR ALLEGED TO BE CAUSED BY OR IN CONNECTION WITH USE OF OR RELIANCE ON ANY SUCH CONTENT, GOODS OR SERVICES AVAILABLE ON OR THROUGH ANY SUCH THIRD PARTY WEB SITES OR SERVICES.
 
@@ -178,4 +184,4 @@ BY USING SERVICE OR OTHER SERVICES PROVIDED BY US, YOU ACKNOWLEDGE THAT YOU HAVE
 
 ## 22\. **Contact Us**
 
-Please send your feedback, comments, requests for technical support by email: **tanzanite.lpu@gmail.com**.
+Please send your feedback, comments, requests for technical support by email: **tanzanite.lpu@gmail.com**, or you can send them to [HATSUNE MIKU#0001](https://discord.com/users/571889108046184449/) directly on discord.
