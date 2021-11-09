@@ -40,7 +40,7 @@ In order to exercise Your right of cancellation, You must inform Us of your deci
 
 We will reimburse You no later than 14 days from the day on which We receive the returned Goods. We will use the same means of payment as You used for the Order, and You will not incur any fees for such reimbursement.
 
-## Contact Us
+## 3\. Contact Us
 
 If you have any questions about our Returns and Refunds Policy, please contact us:
 
