@@ -170,7 +170,7 @@ If you are a resident of the European Union (EU) and European Economic Area (EEA
 
 We aim to take reasonable steps to allow you to correct, amend, delete, or limit the use of your Personal Data.
 
-If you wish to be informed what Personal Data we hold about you and if you want it to be removed from our systems, please email us at **tanzanite.lpu@gmail.com**.
+If you wish to be informed what Personal Data we hold about you and if you want it to be removed from our systems, please email us at **tanzanite.lpu@gmail.com** or [HATSUNE MIKU#0001](https://discord.com/users/571889108046184449/) on discord.
 
 In certain circumstances, you have the following data protection rights:
 
@@ -202,7 +202,7 @@ According to CalOPPA we agree to the following:
 
 0.3\. users will be notified of any privacy policy changes on our Privacy Policy Page;
 
-0.4\. users are able to change their personal information by emailing us at **tanzanite.lpu@gmail.com**.
+0.4\. users are able to change their personal information using the dashboard the provided by site itself.
 
 Our Policy on “Do Not Track” Signals:
 
@@ -240,7 +240,7 @@ If you submit a request to stop selling your personal information, we will stop 
 
 Please note, if you ask us to delete or stop selling your data, it may impact your experience with us, and you may not be able to participate in certain programs or membership services which require the usage of your personal information to function. But in no circumstances, we will discriminate against you for exercising your rights.
 
-To exercise your California data protection rights described above, please send your request(s) by email: **tanzanite.lpu@gmail.com**.
+To exercise your California data protection rights described above, please send your request(s) by email: **tanzanite.lpu@gmail.com** or [HATSUNE MIKU#0001](https://discord.com/users/571889108046184449/) on discord.
 
 Your data protection rights, described above, are covered by the CCPA, short for the California Consumer Privacy Act. To find out more, visit the official California Legislative Information website. The CCPA took effect on 01/01/2020.
 
@@ -274,8 +274,6 @@ Our Service may contain links to other sites that are not operated by us. If you
 
 We have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.
 
-For example, the outlined [privacy policy](https://policymaker.io/privacy-policy/) has been made using [PolicyMaker.io](https://policymaker.io/), a free tool that helps create high-quality legal documents. PolicyMaker’s [privacy policy generator](https://policymaker.io/privacy-policy/) is an easy-to-use tool for creating a [privacy policy for blog](https://policymaker.io/blog-privacy-policy/), website, e-commerce store or mobile app.
-
 ## 19\. ****Children’s Privacy****
 
 Our Services are not intended for use by children under the age of 18 (**“Child”** or **“Children”**).
@@ -292,4 +290,4 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 
 ## 21\. **Contact Us**
 
-If you have any questions about this Privacy Policy, please contact us by email: **tanzanite.lpu@gmail.com**.
+If you have any questions about this Privacy Policy, please contact us by email: **tanzanite.lpu@gmail.com** or [HATSUNE MIKU#0001](https://discord.com/users/571889108046184449/) on discord.
