@@ -30,10 +30,10 @@ For the purposes of this Return and Refund Policy:
 
 You are entitled to cancel your order right at the moment when the `Razorpay Payment portal` shows up or you can cancel the payment in midway.
 
-## 4\. Your Refund Rights
+## 3\. Your Refund Rights
 We do not initiate any refunds after you have successfully ordered your Tournament Tickets from our [site](https://tanzanitelpu.com).
 
-## 5\. Contact Us
+## 4\. Contact Us
 
 If you have any questions about our Cancellation and Refunds Policy, please contact us:
 
