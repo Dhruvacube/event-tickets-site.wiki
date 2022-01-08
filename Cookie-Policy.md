@@ -31,7 +31,7 @@ Many web browsers are set so that they would automatically accept all cookies.
 You may refuse and make a preference which cookies you allow by choosing it in our Cookie Consent Banner. Also all the cookies will be set if you accept all by clicking "Accept All" on our Cookie Consent Banner.
 The Visitors may, at their discretion, manage, block or delete cookies, if the settings of their browser or device enable them to do so. Nevertheless, if you refuse or block the cookies or other similar technologies, some functions of the Site may be inaccessible to you or they may operate not properly.
 We draw your attention that necessary cookies are critical for functioning of our Site, and in case of your objections, some features of the Site may not work or may not work properly.
-You may require that we delete all the data about you, as collected and processed with the help of the cookies, by contacting to the email address tanzanite.lpu@gmail.com or [HATSUNE MIKU#0001](https://discord.com/users/571889108046184449/) on discord.
+You may require that we delete all the data about you, as collected and processed with the help of the cookies, by contacting to the email address tanzanite.lpu@gmail.com or [HATSUNE MIKU#9955](https://discord.com/users/887549958931247137/) on discord.
 You may find more information about how to delete cookies, as well as the other useful information related to the use of the cookies, on the website http://www.allaboutcookies.org/.
 
 
