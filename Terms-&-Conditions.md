@@ -12,7 +12,7 @@ Our Privacy Policy also governs your use of our Service and explains how we coll
 
 Your agreement with us includes these Terms and our Privacy Policy (“Agreements”). You acknowledge that you have read and understood Agreements, and agree to be bound of them.
 
-If you do not agree with (or cannot comply with) Agreements, then you may not use the Service, but please let us know by emailing at **tanzanite.lpu@gmail.com** or sending a direct message to [HATSUNE MIKU#9955](https://discord.com/users/887549958931247137/) on discord, so we can try to find a solution. These Terms apply to all visitors, users and others who wish to access or use Service.
+If you do not agree with (or cannot comply with) Agreements, then you may not use the Service, but please let us know by emailing at **tanzanite.lpu@gmail.com** or sending a direct message to, so we can try to find a solution. These Terms apply to all visitors, users and others who wish to access or use Service.
 
 ## 2\. **Communications**
 
@@ -112,7 +112,7 @@ You can contact our Copyright Agent via email at tanzanite.lpu@gmail.com.
 
 ## 12\. **Error Reporting and Feedback**
 
-You may provide us either directly at tanzanite.lpu@gmail.com or send it to [HATSUNE MIKU#9955](https://discord.com/users/887549958931247137/) directly on discord with information and feedback concerning errors, suggestions for improvements, ideas, problems, complaints, and other matters related to our Service (“Feedback”). You acknowledge and agree that: 
+You may provide us either directly at tanzanite.lpu@gmail.com send it with information and feedback concerning errors, suggestions for improvements, ideas, problems, complaints, and other matters related to our Service (“Feedback”). You acknowledge and agree that: 
 
 (i) you shall not retain, acquire or assert any intellectual property right or other right, title or interest in or to the Feedback; 
 
@@ -184,4 +184,4 @@ BY USING SERVICE OR OTHER SERVICES PROVIDED BY US, YOU ACKNOWLEDGE THAT YOU HAVE
 
 ## 22\. **Contact Us**
 
-Please send your feedback, comments, requests for technical support by email: **tanzanite.lpu@gmail.com**, or you can send them to [HATSUNE MIKU#9955](https://discord.com/users/887549958931247137/) directly on discord.
+Please send your feedback, comments, requests for technical support by email: **tanzanite.lpu@gmail.com**, or you can send them 
